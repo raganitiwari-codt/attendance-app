@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="@drawable/bg_layout"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_margin="10dp"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:layout_width="120dp"
+            android:layout_height="50dp"
+            android:layout_gravity="center"
+            android:layout_marginLeft="100dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="10dp"
+            android:src="@drawable/codticon" />
+
+        <ImageView
+            android:id="@+id/ivsetting"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginLeft="70dp"
+            android:src="@drawable/settings" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvcheckmsg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:padding="10dp"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:padding="8dp"
+        android:textColor="@color/black"
+        android:text="Please align your face to mark attendance"
+        android:textSize="12sp" />
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginTop="20dp">
+
+        <com.codt.codtattendanceapp.views.RoundedFrameLayout
+            android:id="@+id/roundedFrameLayout"
+            android:layout_width="300dp"
+            android:layout_height="440dp"
+            android:background="@android:color/transparent">
+
+            <androidx.camera.view.PreviewView
+                android:id="@+id/ivcamera"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+        </com.codt.codtattendanceapp.views.RoundedFrameLayout>
+
+        <RelativeLayout
+            android:layout_width="300dp"
+            android:id="@+id/progress_bar"
+            android:alpha=".5"
+            android:background="@drawable/bg_white"
+            android:visibility="gone"
+            android:layout_height="440dp">
+
+            <ProgressBar
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_centerInParent="true"
+                android:progressTint="@color/color_9FEDF8"
+                android:secondaryProgressTint="@color/white" />
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <Button
+        android:id="@+id/btnCaptureimg"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:layout_margin="20dp"
+        android:background="@drawable/button_border"
+        android:elevation="20dp"
+        android:text="Capture Image"
+        android:textSize="15dp"
+        android:visibility="gone"
+        app:backgroundTint="@null" />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:gravity="center">
+        <ImageView
+            android:layout_width="25dp"
+            android:layout_height="25dp"
+            android:src="@drawable/scanicon"
+            android:layout_gravity="center"/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scanning face..."
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:padding="5dp"
+            android:textColor="@color/black"/>
+    </LinearLayout>
+
+</LinearLayout>
