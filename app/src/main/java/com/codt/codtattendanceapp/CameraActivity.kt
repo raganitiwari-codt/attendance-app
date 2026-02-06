@@ -119,6 +119,7 @@ class CameraActivity : AppCompatActivity() {
                 override fun onError(exception: ImageCaptureException) {
                     progress.visibility= View.GONE
                     Toast.makeText(this@CameraActivity, "Capture Failed", Toast.LENGTH_SHORT).show()
+                    finish()
                 }
             }
         )
@@ -142,6 +143,7 @@ class CameraActivity : AppCompatActivity() {
                 progress.visibility= View.GONE
                 Toast.makeText(this@CameraActivity, "No face detected", Toast.LENGTH_SHORT).show()
                 deleteCapturedImage(file)
+                finish()
                 return@launch
             }
 
@@ -163,6 +165,7 @@ class CameraActivity : AppCompatActivity() {
             } else {
                 Toast.makeText(this@CameraActivity, "Face not matched", Toast.LENGTH_LONG).show()
                 deleteCapturedImage(file)
+                finish()
                 onBackPressedDispatcher.onBackPressed()
             }
         }
