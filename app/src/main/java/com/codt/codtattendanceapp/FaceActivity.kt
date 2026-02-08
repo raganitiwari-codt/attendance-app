@@ -90,6 +90,7 @@ class FaceActivity : AppCompatActivity() {
     inner class FaceAnalyzer : ImageAnalysis.Analyzer {
         private val detector = FaceDetection.getClient(
             FaceDetectorOptions.Builder()
+                .setPerformanceMode(FaceDetectorOptions.PERFORMANCE_MODE_FAST)
                 .setPerformanceMode(FaceDetectorOptions.PERFORMANCE_MODE_ACCURATE)
                 .setLandmarkMode(FaceDetectorOptions.LANDMARK_MODE_ALL)
                 .setClassificationMode(FaceDetectorOptions.CLASSIFICATION_MODE_ALL)
